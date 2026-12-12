@@ -1,1 +1,0 @@
-import fs from'node:fs';let f=fs.readdirSync('/input')[0],l=fs.readFileSync('/input/'+f,'utf8').split('\n');fs.mkdirSync('/output',{recursive:!0});fs.writeFileSync('/output/'+f.slice(0,-3)+'.out',l.slice(1,+l[0]+1).map(s=>s.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n'))
