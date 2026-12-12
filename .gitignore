@@ -1,4 +1,4 @@
+node_modules/
 __pycache__/
 *.pyc
-entry.txt
-out/
+.DS_Store
